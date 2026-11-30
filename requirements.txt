@@ -1,0 +1,12 @@
+# Command to install packages from txt file
+# python -m pip install -r requirements.txt
+
+ollama
+langchain
+langchain_ollama
+langchain_core
+transformers
+tokenizers
+tiktoken
+langchain_community
+pydantic

@@ -10,3 +10,4 @@ tokenizers
 tiktoken
 langchain_community
 pydantic
+pypdf

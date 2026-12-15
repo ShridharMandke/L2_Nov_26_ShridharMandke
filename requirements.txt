@@ -12,3 +12,4 @@ langchain_community
 pydantic
 pypdf
 gradio
+langgraph.checkpoint.sqlite
